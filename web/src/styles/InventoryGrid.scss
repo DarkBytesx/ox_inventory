@@ -1,0 +1,23 @@
+.inventory-grid-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: calc(2px * 2);
+}
+.inventory-grid-header-wrapper {
+  display: flex;
+  flex-direction: row;
+  background-color: #2a2a2a;
+  padding: 10px;
+  p {
+    font-size: 14px;
+    color: #fff;
+  }
+}
+
+.inventory-grid-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  padding: 10px;
+  background-color: #1a1a1a;
+}
